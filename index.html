@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>scrolling in 3d</title>
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing: border-box;
+        }
+        body{
+            overflow: hidden;
+        }
+        canvas{
+            height:100vh;
+            width:100%;
+            top:0;
+            left:0;
+            position:fixed;
+            background-color:transparent;
+        }
+        .container{
+            height:100vh;
+            width:100%;
+            background-color:transparent;
+        }
+        .container img{
+            height:100%;
+            width:100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="japanese-night-scene.jpg" alt="">
+    </div>
+    <canvas></canvas>
+    <script type="importmap">
+        {
+            "imports":
+            {
+               "three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+               "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" integrity="sha512-f6bQMg6nkSRw/xfHw5BCbISe/dJjXrVGfz9BSDwhZtiErHwk7ifbmBEtF9vFW8UNIQPhV2uEFVyI/UHob9r7Cw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="module" src="function.js"></script>
+</body>
+</html>
